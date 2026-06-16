@@ -27,8 +27,8 @@
 
                     <div class="flex gap-3">
                         <a href="{{ route('produtos.edit', $produto->id) }}" 
-                           class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md font-medium transition shadow">
-                           Editar
+                            class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md font-medium transition shadow">
+                                Editar
                         </a>
 
                         <form action="{{ route('produtos.destroy', $produto->id) }}" method="POST">
